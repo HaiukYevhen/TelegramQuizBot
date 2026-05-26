@@ -1,0 +1,321 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\telegramquizbot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:telegramquizbot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\controllers\\botcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:controllers\\botcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\config\\botconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:config\\botconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\services\\testloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:services\\testloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\services\\itestloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:services\\itestloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\models\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:models\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\models\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:models\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\data\\entities\\testresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:data\\entities\\testresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\tests\\geography_test.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:tests\\geography_test.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\tests\\math_test.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:tests\\math_test.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|c:\\users\\user\\projects\\5curs\\marketing communications in the information society\\1\\telegramquizbot\\telegramquizbot.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{375EDB5A-53CB-4A08-A11B-383369685707}|TelegramQuizBot.csproj|solutionrelative:telegramquizbot.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BotController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Controllers\\BotController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BotController.cs",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Controllers\\BotController.cs",
+              "RelativeToolTip": "Controllers\\BotController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAIYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:37:31.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BotConfig.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Config\\BotConfig.cs",
+              "RelativeDocumentMoniker": "Config\\BotConfig.cs",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Config\\BotConfig.cs",
+              "RelativeToolTip": "Config\\BotConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:26:38.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Test.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Models\\Test.cs",
+              "RelativeDocumentMoniker": "Models\\Test.cs",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Models\\Test.cs",
+              "RelativeToolTip": "Models\\Test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:28:55.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITestLoader.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Services\\ITestLoader.cs",
+              "RelativeDocumentMoniker": "Services\\ITestLoader.cs",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Services\\ITestLoader.cs",
+              "RelativeToolTip": "Services\\ITestLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:33:05.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TestLoader.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Services\\TestLoader.cs",
+              "RelativeDocumentMoniker": "Services\\TestLoader.cs",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Services\\TestLoader.cs",
+              "RelativeToolTip": "Services\\TestLoader.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwDUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:33:32.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-05T13:32:24.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-05T10:53:22.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Models\\UserSession.cs",
+              "RelativeDocumentMoniker": "Models\\UserSession.cs",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Models\\UserSession.cs",
+              "RelativeToolTip": "Models\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:29:32.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:30:17.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TelegramQuizBot.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\TelegramQuizBot.csproj",
+              "RelativeDocumentMoniker": "TelegramQuizBot.csproj",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\TelegramQuizBot.csproj",
+              "RelativeToolTip": "TelegramQuizBot.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-05T10:57:49.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TestResult.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Data\\Entities\\TestResult.cs",
+              "RelativeDocumentMoniker": "Data\\Entities\\TestResult.cs",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Data\\Entities\\TestResult.cs",
+              "RelativeToolTip": "Data\\Entities\\TestResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:32:16.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Data\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Data\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Data\\Entities\\User.cs",
+              "RelativeToolTip": "Data\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:32:02.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T10:53:27.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "geography_test.yml",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Tests\\geography_test.yml",
+              "RelativeDocumentMoniker": "Tests\\geography_test.yml",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Tests\\geography_test.yml",
+              "RelativeToolTip": "Tests\\geography_test.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-03-05T11:36:32.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "math_test.yml",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Tests\\math_test.yml",
+              "RelativeDocumentMoniker": "Tests\\math_test.yml",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\Tests\\math_test.yml",
+              "RelativeToolTip": "Tests\\math_test.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-03-05T11:36:04.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TelegramQuizBot.http",
+              "DocumentMoniker": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\TelegramQuizBot.http",
+              "RelativeDocumentMoniker": "TelegramQuizBot.http",
+              "ToolTip": "C:\\Users\\User\\Projects\\5curs\\Marketing communications in the information society\\1\\TelegramQuizBot\\TelegramQuizBot.http",
+              "RelativeToolTip": "TelegramQuizBot.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-05T10:53:23.558Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 177,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

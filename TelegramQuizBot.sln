@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelegramQuizBot", "TelegramQuizBot.csproj", "{375EDB5A-53CB-4A08-A11B-383369685707}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{375EDB5A-53CB-4A08-A11B-383369685707}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{375EDB5A-53CB-4A08-A11B-383369685707}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{375EDB5A-53CB-4A08-A11B-383369685707}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{375EDB5A-53CB-4A08-A11B-383369685707}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD8768EE-D56A-40DE-88E9-8BFC18D5F554}
+	EndGlobalSection
+EndGlobal
